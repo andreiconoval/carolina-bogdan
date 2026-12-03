@@ -23,8 +23,12 @@
     if (e.key === "Enter" || e.key === "Escape") openInvite();
   });
 
-  // Skip the envelope when arriving on a deep link (e.g. /#rsvp)
-  if (location.hash && location.hash !== "#home") {
+  // Stagger indices for the hero entrance and flower line-drawing
+  document.querySelectorAll(".hero__frame > :not(.flower)").forEach((el, i) => el.style.setProperty("--i", i));
+  document.querySelectorAll(".flower path").forEach((el, i) => el.style.setProperty("--p", i));
+
+  // Skip the envelope when arriving on a deep link (e.g. /#confirmare)
+  if (location.hash && location.hash !== "#acasa") {
     intro.style.display = "none";
     body.classList.remove("locked");
     body.classList.add("ready");
@@ -56,7 +60,7 @@
   setInterval(tick, 1000);
 
   /* ---------- Scroll reveal (with stagger for siblings) ---------- */
-  document.querySelectorAll(".cards, .timeline, .travel__grid, .faq__list").forEach((group) => {
+  document.querySelectorAll(".cards, .timeline, .location__grid, .faq__list").forEach((group) => {
     [...group.querySelectorAll(".reveal")].forEach((el, i) => el.style.setProperty("--delay", `${i * 0.12}s`));
   });
 
