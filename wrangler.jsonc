@@ -6,6 +6,6 @@
     "directory": "."
   },
   "routes": [
-    { "pattern": "nunta.lairapp.org", "custom_domain": true }
+    { "pattern": "carolina-bogdan.lairapp.org", "custom_domain": true }
   ]
 }
