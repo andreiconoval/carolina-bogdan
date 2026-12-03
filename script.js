@@ -32,6 +32,7 @@
     intro.style.display = "none";
     body.classList.remove("locked");
     body.classList.add("ready");
+    startPetals();
   }
 
   /* ---------- Countdown ---------- */
@@ -101,14 +102,18 @@
     if (reduceMotion) return;
     const spawn = () => {
       const p = document.createElement("span");
-      p.className = "petal";
+      // mostly blush/rose, occasionally a deep burgundy one
+      const r = Math.random();
+      p.className = `petal petal--${r < 0.45 ? 1 : r < 0.85 ? 2 : 3}`;
+      p.innerHTML = "<i></i>";
       p.style.left = `${Math.random() * 100}vw`;
-      p.style.setProperty("--s", `${8 + Math.random() * 10}px`);
-      p.style.setProperty("--d", `${10 + Math.random() * 10}s`);
+      p.style.setProperty("--s", `${10 + Math.random() * 12}px`);
+      p.style.setProperty("--d", `${9 + Math.random() * 9}s`);
+      p.style.setProperty("--f", `${1.6 + Math.random() * 2.4}s`);
       petalLayer.appendChild(p);
       p.addEventListener("animationend", (e) => { if (e.animationName === "fall") p.remove(); });
     };
-    for (let i = 0; i < 6; i++) setTimeout(spawn, i * 400);
-    setInterval(() => { if (!document.hidden && petalLayer.childElementCount < 18) spawn(); }, 1400);
+    for (let i = 0; i < 10; i++) setTimeout(spawn, i * 300);
+    setInterval(() => { if (!document.hidden && petalLayer.childElementCount < 24) spawn(); }, 900);
   }
 })();
