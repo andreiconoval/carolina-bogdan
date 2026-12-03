@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carolina &amp; Bogdan — Nunta · 28 mai 2027</title>
+  <meta name="description" content="Ne căsătorim! Vă așteptăm alături de noi pe 28 mai 2027, la Idoni by Jubile, Ciolpani." />
+  <meta property="og:title" content="Carolina &amp; Bogdan — Ne căsătorim!" />
+  <meta property="og:description" content="28 mai 2027 · ora 19:00 · Idoni by Jubile, Ciolpani" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+
+  <!-- ============ Envelope intro ============ -->
+  <div id="intro" class="intro" aria-hidden="false">
+    <div class="envelope" id="envelope">
+      <div class="envelope__back"></div>
+      <div class="envelope__letter">
+        <span class="script">Carolina &amp; Bogdan</span>
+        <span class="small-caps">28 · 05 · 2027</span>
+      </div>
+      <div class="envelope__front"></div>
+      <div class="envelope__flap"></div>
+      <button class="envelope__seal" id="openInvite" aria-label="Deschide invitația">C&amp;B</button>
+    </div>
+    <p class="intro__hint">Atinge sigiliul pentru a deschide</p>
+  </div>
+
+  <!-- Floating petals layer -->
+  <div class="petals" aria-hidden="true"></div>
+
+  <!-- ============ Navigation ============ -->
+  <nav class="nav" id="nav">
+    <a href="#acasa" class="nav__brand script">C &amp; B</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Meniu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#detalii">Detalii</a></li>
+      <li><a href="#program">Program</a></li>
+      <li><a href="#locatie">Locație</a></li>
+      <li><a href="#intrebari">Întrebări</a></li>
+      <li><a href="#confirmare" class="nav__cta">Confirmă</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ============ Hero (mirrors the printed invitation) ============ -->
+    <section id="acasa" class="hero">
+      <div class="hero__frame">
+        <span class="corner corner--tl" aria-hidden="true"></span>
+        <span class="corner corner--br" aria-hidden="true"></span>
+
+        <svg class="flower" viewBox="0 0 220 280" aria-hidden="true">
+          <!-- stems -->
+          <path pathLength="1" d="M150 275 C 140 220, 118 170, 92 128" />
+          <path pathLength="1" d="M128 200 C 148 168, 168 140, 180 104" />
+          <path pathLength="1" d="M106 150 C 120 110, 150 80, 176 60" />
+          <!-- big flower -->
+          <path pathLength="1" d="M92 128 C 58 120, 34 92, 46 66 C 58 44, 86 62, 92 128" />
+          <path pathLength="1" d="M92 128 C 98 86, 122 60, 144 72 C 164 86, 134 120, 92 128" />
+          <path pathLength="1" d="M92 128 C 70 98, 70 54, 92 40 C 112 30, 112 86, 92 128" />
+          <path pathLength="1" d="M92 128 L 62 80 M92 128 L 92 58 M92 128 L 124 82" />
+          <!-- small flower -->
+          <path pathLength="1" d="M180 104 C 160 98, 150 78, 160 64 C 170 54, 184 70, 180 104" />
+          <path pathLength="1" d="M180 104 C 186 80, 200 68, 210 78 C 218 90, 200 104, 180 104" />
+          <!-- bud -->
+          <path pathLength="1" d="M176 60 C 168 44, 176 26, 190 26 C 204 30, 200 52, 176 60" />
+          <!-- leaves -->
+          <path pathLength="1" d="M138 236 C 158 222, 186 226, 200 246 C 178 254, 152 250, 138 236" />
+          <path pathLength="1" d="M120 182 C 98 178, 78 186, 66 204 C 88 210, 110 202, 120 182" />
+        </svg>
+
+        <p class="monogram script">C&amp;B’s</p>
+        <p class="hero__wedding">Wedding</p>
+        <h1 class="hero__title">Ne căsătorim!</h1>
+        <p class="hero__text">Pentru că cele mai frumoase momente sunt cele împărtășite cu oamenii dragi, abia așteptăm să vă avem alături la nunta noastră!</p>
+        <div class="divider"><span></span><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.5-9C.8 8.6 2.6 4.5 6.4 4.5c2.3 0 3.9 1.4 5.6 3.3 1.7-1.9 3.3-3.3 5.6-3.3 3.8 0 5.6 4.1 3.9 7.5C19 16.6 12 21 12 21z"/></svg><span></span></div>
+        <p class="hero__date">Vineri · 28 mai 2027 · ora 19:00</p>
+        <p class="hero__place">Idoni by Jubile · Ciolpani, Ilfov</p>
+
+        <div class="countdown" id="countdown" data-date="2027-05-28T19:00:00+03:00">
+          <div><span data-unit="days">000</span><small>Zile</small></div>
+          <div><span data-unit="hours">00</span><small>Ore</small></div>
+          <div><span data-unit="minutes">00</span><small>Minute</small></div>
+          <div><span data-unit="seconds">00</span><small>Secunde</small></div>
+        </div>
+
+        <a href="#confirmare" class="btn">Confirmă prezența</a>
+        <p class="hero__sign">Carolina &amp; Bogdan Dinu</p>
+      </div>
+      <a href="#detalii" class="scroll-cue" aria-label="Derulează în jos"><span></span></a>
+    </section>
+
+    <!-- ============ Details ============ -->
+    <section id="detalii" class="section details">
+      <header class="section__head reveal">
+        <p class="eyebrow">Când &amp; unde</p>
+        <h2>Detalii</h2>
+      </header>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48"><rect x="8" y="11" width="32" height="29" rx="3" /><path d="M8 19h32M16 7v8M32 7v8" /></svg>
+          </div>
+          <h3>Data</h3>
+          <p class="card__time">Vineri</p>
+          <p>28 mai 2027</p>
+          <a class="link" href="nunta-carolina-bogdan.ics" download>Adaugă în calendar →</a>
+        </article>
+
+        <article class="card card--featured reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48"><path d="M16 6h16l-2 14a6 6 0 0 1-12 0zM24 26v14M16 42h16" /></svg>
+          </div>
+          <h3>Ora</h3>
+          <p class="card__time">19:00</p>
+          <p>Vă așteptăm cu drag<br />de la ora 19:00</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48"><path d="M24 43s-13-12-13-23a13 13 0 0 1 26 0c0 11-13 23-13 23z" /><circle cx="24" cy="20" r="5" /></svg>
+          </div>
+          <h3>Locația</h3>
+          <p class="card__time">Idoni by Jubile</p>
+          <p>Str. Platanilor<br />loc. Ciolpani, jud. Ilfov</p>
+          <a class="link" href="#locatie">Vezi harta →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ Program (placeholder times — edit as needed) ============ -->
+    <section id="program" class="section schedule">
+      <header class="section__head reveal">
+        <p class="eyebrow">Seara noastră</p>
+        <h2>Program</h2>
+      </header>
+
+      <ol class="timeline">
+        <li class="reveal"><time>19:00</time><div><h4>Sosirea invitaților</h4><p>Cocktail de bun venit</p></div></li>
+        <li class="reveal"><time>20:00</time><div><h4>Intrarea mirilor</h4><p>Primul toast împreună</p></div></li>
+        <li class="reveal"><time>20:30</time><div><h4>Cina festivă</h4><p>Bucate alese și povești frumoase</p></div></li>
+        <li class="reveal"><time>22:00</time><div><h4>Dansul mirilor</h4><p>Apoi ringul de dans e al vostru</p></div></li>
+        <li class="reveal"><time>00:00</time><div><h4>Tortul miresei</h4><p>Și petrecerea continuă</p></div></li>
+      </ol>
+    </section>
+
+    <!-- ============ Location ============ -->
+    <section id="locatie" class="section location">
+      <header class="section__head reveal">
+        <p class="eyebrow">Cum ajungeți</p>
+        <h2>Locația</h2>
+      </header>
+
+      <div class="location__grid">
+        <div class="location__info reveal">
+          <h3>Idoni by Jubile</h3>
+          <p>Str. Platanilor<br />loc. Ciolpani, jud. Ilfov</p>
+          <div class="location__actions">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Idoni%20by%20Jubile%20Ciolpani" target="_blank" rel="noopener">Google Maps</a>
+            <a class="btn btn--ghost" href="https://waze.com/ul?q=Idoni%20by%20Jubile%20Ciolpani&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+          </div>
+        </div>
+        <div class="location__map reveal">
+          <iframe
+            title="Hartă Idoni by Jubile, Ciolpani"
+            src="https://maps.google.com/maps?q=Idoni%20by%20Jubile%2C%20Ciolpani%2C%20Ilfov&amp;z=14&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ (placeholder answers — edit as needed) ============ -->
+    <section id="intrebari" class="section faq">
+      <header class="section__head reveal">
+        <p class="eyebrow">Bine de știut</p>
+        <h2>Întrebări</h2>
+      </header>
+
+      <div class="faq__list">
+        <details class="reveal"><summary>Până când confirm prezența?</summary><p>Vă rugăm să ne confirmați prezența până la 1 aprilie 2027, ca să putem pregăti totul cum se cuvine.</p></details>
+        <details class="reveal"><summary>Există un dress code?</summary><p>Ținută elegantă. Nuanțele pastelate și vișinii sunt binevenite!</p></details>
+        <details class="reveal"><summary>Pot veni însoțit?</summary><p>Invitația specifică numele tuturor celor invitați. Dacă aveți nelămuriri, scrieți-ne!</p></details>
+        <details class="reveal"><summary>Ce cadou să aducem?</summary><p>Prezența voastră este cel mai frumos cadou. Dacă doriți totuși să ne oferiți ceva, un dar în plic ne va ajuta să ne începem frumos noul drum.</p></details>
+      </div>
+    </section>
+
+    <!-- ============ RSVP ============ -->
+    <section id="confirmare" class="section rsvp">
+      <div class="rsvp__card reveal">
+        <p class="eyebrow">Vă rugăm să confirmați până la 1 aprilie 2027</p>
+        <h2>Ne veți fi alături?</h2>
+        <p>Ne-ar bucura enorm să sărbătorim împreună. Spuneți-ne dacă puteți ajunge și dacă aveți preferințe alimentare.</p>
+        <!-- Static hosting: point these at a Google Form / Tally and your real phone number -->
+        <div class="rsvp__actions">
+          <a class="btn" href="https://forms.gle/your-form-id" target="_blank" rel="noopener">Confirmă online</a>
+          <a class="btn btn--ghost" href="https://wa.me/40700000000?text=Confirm%20prezen%C8%9Ba%20la%20nunta%20Carolinei%20%C8%99i%20a%20lui%20Bogdan" target="_blank" rel="noopener">Scrie-ne pe WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="script">Carolina &amp; Bogdan</p>
+    <p>28 · 05 · 2027 · Ciolpani</p>
+    <p class="footer__tag">Cu drag, familia Dinu</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
